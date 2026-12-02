@@ -1,0 +1,9 @@
+{
+  "name": "advanced-verstka",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "jquery": "^4.1.0",
+    "playable": "^2.15.4"
+  }
+}
