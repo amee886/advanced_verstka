@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <title>Видеоплеер</title>
+  <link rel="stylesheet" href="./font-awesome-4.7.0/css/font-awesome.min.css">
 </head>
 <body>
 <div id="player" style="width: 800px; height: 600px;">
@@ -12,7 +13,9 @@
 <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
 <script src="https://unpkg.com/playable@2.10.3/dist/statics/playable.bundle.min.js"></script>
 <script src="player.js"></script>
-<button type="button">Play!</button>
+<button type="button">
+  <i class="fa fa-play"></i>
+</button>
 <script type="text/javascript">
   createPlayer({elementId: 'player'});
 </script>
