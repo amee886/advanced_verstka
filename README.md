@@ -12,6 +12,11 @@
 
 ![Как выглядит сайт со всеми кнопками](screenshot.png)
 
+## Ссылка на demo плеер
+
+https://amee886.github.io/advanced_verstka/
+[Открыть демо видеоплеера](https://amee886.github.io/advanced_verstka/)
+
 ## Структура проекта
 
 - `index.html` — разметка плеера и кнопок, подключение библиотек и запуск плеера.
