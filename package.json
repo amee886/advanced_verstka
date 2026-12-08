@@ -4,6 +4,25 @@
   "private": true,
   "dependencies": {
     "jquery": "^4.1.0",
+    "normalize.css": "^8.0.1",
     "playable": "^2.15.4"
-  }
+  },
+  "description": "Учебный видеоплеер на HTML, CSS и JavaScript. Воспроизведение и управление видео обеспечивает библиотека [devmanorg/video-player-jslib](https://github.com/devmanorg/video-player-jslib). Для значков на кнопках используется Font Awesome 4.7.0.",
+  "main": "player.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amee886/advanced_verstka.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/amee886/advanced_verstka/issues"
+  },
+  "homepage": "https://github.com/amee886/advanced_verstka#readme"
 }
