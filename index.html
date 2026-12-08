@@ -5,6 +5,9 @@
   <title>Видеоплеер</title>
   <link rel="stylesheet" href="./font-awesome-4.7.0/css/font-awesome.min.css">
   <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 </head>
 <body>
 <div id="player" class="video-player">
@@ -12,6 +15,7 @@
   <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
   <script src="https://unpkg.com/playable@2.10.3/dist/statics/playable.bundle.min.js"></script>
   <script src="player.js"></script>
+
   <div class="player-controls">
   <button class="js-play-button player-button">
     <i class="fa fa-play"></i>
@@ -25,7 +29,17 @@
   <button class="js-volume-button player-button">
     <i class="fa fa-volume-off"></i>
   </button>
+
+  <div class="player-time">
+    <span class="js-current-time"></span>
+    </div>
+
   <div class="player-spacer"></div>
+
+  <div class="player-time">
+    <span class="js-duration"></span>
+  </div>
+
   <button class="js-fullscreen-button player-button">
     <i class="fa fa-expand"></i>
   </button>

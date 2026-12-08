@@ -24,11 +24,17 @@
 }
 
 .player-button {
-  width: 36px;
+  width: 37px;
   height: 44px;
   border: none;
   font-size: 20px;
   background: transparent;
   color: white;
   cursor: pointer;
+}
+
+.player-time {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  color: #FFFFFF;
 }
