@@ -38,3 +38,36 @@
   font-weight: 400;
   color: #FFFFFF;
 }
+.player-progress {
+  flex-grow: 1;
+  height: 5px;
+  background-color: black;
+  cursor: pointer;
+  margin: 0 10px;
+}
+
+.player-progress-slider {
+  height: 100%;
+  width: 0;
+  background-color: red;
+  position: relative;
+}
+
+.player-progress-slider::after {
+  content: "";
+  position: absolute;
+
+  width: 14px;
+  height: 14px;
+
+  background-color: red;
+  border: 3px solid white;
+  border-radius: 50%;
+
+  box-sizing: border-box;
+
+  right: -6px;
+  top: 50%;
+  transform: translateY(-50%);
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.5);
+}
